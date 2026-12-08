@@ -23,7 +23,7 @@ We gratefully acknowledge the work of these open-source projects.
 | entities@4.5.0 | BSD-2-Clause | https://github.com/fb55/entities |
 | flatpickr@4.6.13 | MIT | https://github.com/chmln/flatpickr |
 | focus-visible@5.2.0 | W3C | https://github.com/WICG/focus-visible |
-| hotkeys-js@3.10.1 | MIT | https://github.com/jaywcjlove/hotkeys |
+| hotkeys-js@3.13.15 | MIT | https://github.com/jaywcjlove/hotkeys-js |
 | jw-paginate@1.0.4 | MIT | https://github.com/cornflourblue/jw-paginate |
 | linkify-it@5.0.2 | MIT | https://github.com/markdown-it/linkify-it |
 | lit-html@3.3.2 | BSD-3-Clause | https://github.com/lit/lit |
