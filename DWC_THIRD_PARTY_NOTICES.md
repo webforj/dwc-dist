@@ -19,7 +19,7 @@ We gratefully acknowledge the work of these open-source projects.
 | bbj-masks@1.5.2 | MIT\* | - |
 | date-fns-tz@1.3.8 | MIT | https://github.com/marnusw/date-fns-tz |
 | date-fns@2.30.0 | MIT | https://github.com/date-fns/date-fns |
-| dompurify@3.4.18 | (MPL-2.0 OR Apache-2.0) | https://github.com/cure53/DOMPurify |
+| dompurify@3.5.1 | (MPL-2.0 OR Apache-2.0) | https://github.com/cure53/DOMPurify |
 | entities@4.5.0 | BSD-2-Clause | https://github.com/fb55/entities |
 | flatpickr@4.6.13 | MIT | https://github.com/chmln/flatpickr |
 | focus-visible@5.2.0 | W3C | https://github.com/WICG/focus-visible |
